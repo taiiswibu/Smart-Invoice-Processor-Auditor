@@ -1,0 +1,24 @@
+# --- Core Frameworks ---
+paddlepaddle==2.6.2
+paddleocr>=2.8.1
+
+# --- OCR Sub-Dependencies (Sửa lỗi thiếu module) ---
+attrdict                # Cần cho cấu hình Paddle
+beautifulsoup4          # Xử lý HTML/XML
+cython                  # Biên dịch C cho Python
+fire>=0.3.0             # CLI tool
+fonttools>=4.24.0       # Xử lý font chữ
+imgaug                  # Tăng cường ảnh (Bắt buộc cho OCR)
+lmdb                    # Database cho training/inference
+lxml                    # Xử lý dữ liệu cấu trúc
+openpyxl                # Xuất file Excel
+pyclipper               # Tính toán đa giác
+shapely                 # Xử lý hình học
+scikit-image            # Xử lý hậu kỳ ảnh
+rapidfuzz               # Tính toán độ tương đồng văn bản
+
+# --- AI, Database & UI ---
+ollama                  # Kết nối Agent Qwen
+chromadb                # Lưu trữ Vector RAG
+streamlit               # Giao diện Dashboard
+opencv-python           # Thị giác máy tính

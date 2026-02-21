@@ -1,0 +1,5 @@
+sipa_env/
+sipa_db/
+temp.jpg
+__pycache__/
+.vscode/
